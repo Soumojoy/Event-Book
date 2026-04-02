@@ -56,8 +56,6 @@ const ChairIcon = ({ status, tier }) => {
 const Seat = ({ seat }) => {
   const toggleSeat = useSeatStore((state) => state.toggleSeat);
 
-  const isDisabled = seat.status === "unavailable";
-
   return (
     <div
       className={`seat-item ${seat.status}`}
